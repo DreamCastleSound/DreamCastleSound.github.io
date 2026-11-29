@@ -1,4 +1,0 @@
----
-title: "Plugins"  
----
-Eventually, we'll have downloadables for you to mess with here. But for now, this is a placeholder. 
