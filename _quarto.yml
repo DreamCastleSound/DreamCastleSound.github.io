@@ -3,6 +3,7 @@ project:
 
 website:
   title: "Dream Castle Sound"
+  site-url: "https://dreamcastlesound.github.io"
   navbar:
     left:
       - href: index.qmd
