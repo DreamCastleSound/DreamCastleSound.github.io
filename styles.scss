@@ -65,7 +65,7 @@ body {
   background: transparent !important;
   box-shadow: none !important;
   border: none !important;
-  max-width: 1140px;
+  max-width: 1500px;
   margin: 2rem auto 3rem auto;
   padding: 0 1.5rem;
 }
@@ -110,4 +110,142 @@ main.content {
   border: 1px solid #d8dde6;
   border-radius: 6px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+// =========================================================
+// Mobile & Tablet Responsive Layout
+// =========================================================
+@media (max-width: 991.98px) {
+  // 1. Symmetrical, Slim Wave Candy Navbar
+  .navbar {
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
+    min-height: 40px !important;
+  }
+
+  .navbar .container-fluid {
+    padding-left: 0.5rem !important;   // <-- Matches right edge spacing
+    padding-right: 0.5rem !important;  // <-- Matches left edge spacing
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navbar-brand-container {
+    max-width: none !important;
+    margin: 0 auto !important;
+  }
+
+  .navbar-brand {
+    font-size: 0.92rem !important;
+    letter-spacing: -0.01em !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    white-space: nowrap;
+  }
+
+  .navbar-toggler,
+  #quarto-search .aa-DetachedSearchButton {
+    padding: 0.2rem 0.35rem !important;
+    margin: 0 !important;
+    font-size: 0.85rem !important;
+  }
+
+  // 2. Guaranteed Symmetrical Left & Right Wood Borders
+  #quarto-content {
+    display: block !important;         // Overrides Quarto's lopsided mobile CSS Grid
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin-top: 0.45rem !important;    // <-- Top wood gap
+    margin-bottom: 1.25rem !important;
+    padding-left: 0.45rem !important;  // <-- Left wood border (matches right)
+    padding-right: 0.45rem !important; // <-- Right wood border (matches left)
+  }
+
+  // 3. Elevated White Paper Sheet
+  main.content {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 1.15rem 1rem !important;
+    border-radius: 4px;
+  }
+
+  body {
+    font-size: 0.95rem;
+  }
+
+  h1, .title {
+    font-size: 1.55rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  // 4. Tap-to-Expand Floating "On this page" Drawer on Mobile
+  #quarto-margin-sidebar {
+    display: block !important;
+    position: sticky !important;
+    top: 0.4rem !important;
+    z-index: 1020;
+    width: 100% !important;
+    margin: 0 0 0.55rem 0 !important;
+    padding: 0.45rem 0.75rem !important;
+    background: rgba(35, 39, 46, 0.96) !important;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+  }
+
+  // Un-hide Quarto's inner TOC container
+  #quarto-margin-sidebar nav#TOC {
+    display: block !important;
+  }
+
+  // Header bar with dropdown arrow indicator
+  #quarto-margin-sidebar #toc-title {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem !important;
+    font-weight: 600;
+    margin: 0 !important;
+    color: #e8eef5 !important;
+  }
+
+  #quarto-margin-sidebar #toc-title::after {
+    content: "▾";
+    font-size: 0.95rem;
+    transition: transform 0.2s ease;
+  }
+
+  #quarto-margin-sidebar.toc-open #toc-title::after {
+    transform: rotate(180deg);
+  }
+
+  // Collapsed by default so it only takes 1 slim bar while reading
+  #quarto-margin-sidebar ul {
+    display: none !important;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding-left: 0.25rem !important;
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.15rem !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 0.45rem !important;
+    list-style: none;
+  }
+
+  // Expands cleanly when tapped!
+  #quarto-margin-sidebar.toc-open ul {
+    display: flex !important;
+  }
+
+  #quarto-margin-sidebar .nav-link {
+    padding: 0.15rem 0 !important;
+    font-size: 0.85rem !important;
+    border-left: none !important;
+  }
 }

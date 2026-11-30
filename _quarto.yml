@@ -25,3 +25,21 @@ format:
       - styles.scss
     toc: true
     code-fold: true
+    grid:
+      body-width: 1100px
+      sidebar-width: 250px
+      margin-width: 280px
+    include-after-body:
+      text: |
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+            const toc = document.getElementById("quarto-margin-sidebar");
+            if (toc) {
+              toc.addEventListener("click", function (e) {
+                if (window.innerWidth <= 991.98) {
+                  toc.classList.toggle("toc-open");
+                }
+              });
+            }
+          });
+        </script>
