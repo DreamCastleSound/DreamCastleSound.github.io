@@ -14,7 +14,7 @@ website:
         text: Plugins
     right:
       - icon: github
-        href: https://github.com
+        href: https://github.com/DreamCastleSound
 
 format:
   html:
