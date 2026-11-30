@@ -16,7 +16,7 @@ website:
       - icon: github
         href: https://github.com/DreamCastleSound
       - icon: envelope
-        href: dreamcastlesound@gmail.com
+        href: mailto:dreamcastlesound@gmail.com
 
 format:
   html:
